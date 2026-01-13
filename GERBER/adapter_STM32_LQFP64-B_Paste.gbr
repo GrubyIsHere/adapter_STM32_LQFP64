@@ -1,0 +1,87 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,8.0.0*%
+%TF.CreationDate,2025-03-26T20:49:20+01:00*%
+%TF.ProjectId,adapter_STM32_LQFP64,61646170-7465-4725-9f53-544d33325f4c,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 8.0.0) date 2025-03-26 20:49:20*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+%AMRotRect*
+0 Rectangle, with rotation*
+0 The origin of the aperture is its center*
+0 $1 length*
+0 $2 width*
+0 $3 Rotation angle, in degrees counterclockwise*
+0 Add horizontal line*
+21,1,$1,$2,0,0,$3*%
+G04 Aperture macros list end*
+%ADD10RoundRect,0.079500X-0.079500X-0.100500X0.079500X-0.100500X0.079500X0.100500X-0.079500X0.100500X0*%
+%ADD11RoundRect,0.140000X0.140000X0.170000X-0.140000X0.170000X-0.140000X-0.170000X0.140000X-0.170000X0*%
+%ADD12RoundRect,0.225000X-0.225000X-0.250000X0.225000X-0.250000X0.225000X0.250000X-0.225000X0.250000X0*%
+%ADD13RoundRect,0.140000X0.170000X-0.140000X0.170000X0.140000X-0.170000X0.140000X-0.170000X-0.140000X0*%
+%ADD14RotRect,2.100000X1.800000X135.000000*%
+%ADD15RoundRect,0.140000X-0.140000X-0.170000X0.140000X-0.170000X0.140000X0.170000X-0.140000X0.170000X0*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,ZWORKA_VDDA1*%
+X92274000Y-64770000D03*
+X92964000Y-64770000D03*
+%TD*%
+%TO.C,ZWORKA_VSSA1*%
+X92274000Y-66040000D03*
+X92964000Y-66040000D03*
+%TD*%
+D11*
+%TO.C,C5*%
+X101390000Y-60060000D03*
+X100430000Y-60060000D03*
+%TD*%
+D12*
+%TO.C,C10*%
+X102362000Y-53848000D03*
+X103912000Y-53848000D03*
+%TD*%
+%TO.C,C11*%
+X102362000Y-58420000D03*
+X103912000Y-58420000D03*
+%TD*%
+D13*
+%TO.C,C12*%
+X103350000Y-52042000D03*
+X103350000Y-51082000D03*
+%TD*%
+D14*
+%TO.C,Y1*%
+X99350233Y-57901767D03*
+X97158202Y-55709736D03*
+X98925969Y-53941969D03*
+X101118000Y-56134000D03*
+%TD*%
+D15*
+%TO.C,C1*%
+X94290000Y-51562000D03*
+X95250000Y-51562000D03*
+%TD*%
+M02*
